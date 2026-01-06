@@ -1,0 +1,10 @@
+{
+  "endpoint": "https://api.porkbun.com/api/json/v3",
+  "apiKey": "pk1_YOUR_API_KEY_HERE",
+  "secretApiKey": "sk1_YOUR_API_SECRET_KEY_HERE",
+  "domain": "example.com",
+  "certChainPath": "./certChain.pem",
+  "privKeyPath": "./privateKey.pem",
+  "pubKeyPath": "./publicKey.pem",
+  "notifyEndpoint": "https://ntfy.sh/YOUR-TOPIC-HERE"
+}
