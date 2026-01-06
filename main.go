@@ -162,6 +162,9 @@ func run() int {
 }
 
 func writeFile(path string, data string) bool {
+	if path == "" {
+		return true
+	}
 	file, err := os.Create(path)
 	if err != nil {
 		printNotifyF("Unable to open output file %s: %v\n", path, err)
