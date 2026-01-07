@@ -1,7 +1,9 @@
 # certbun-go
 
 A go rewrite of Porkbun's deprecated [certbun](https://github.com/porkbundomains/certbun) utility.
-Downloads the certificate chain, private key, and public key for a given domain and sends a status message over HTTP using something like [ntfy](https://ntfy.sh)
+
+Downloads the certificate chain, private key, and public key for a given domain and sends a status message over HTTP using something like [ntfy](https://ntfy.sh).
+
 Works with the [v3 Porkbun API](https://porkbun.com/api/json/v3/documentation).
 
 # Usage
